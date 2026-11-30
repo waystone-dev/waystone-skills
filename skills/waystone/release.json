@@ -18,6 +18,6 @@
     "scripts/start.py": "c2cc17a7d85cbb5e8d536d2ce09ce1962ee4f1efc972b092a6215de19e1e54fc"
   },
   "tag": "linux/0.3.0-preview.1",
-  "url": "https://waystone.dev/releases/linux/0.3.0-preview.1/waystone-skill-linux-0.3.0-preview.1.tar.gz",
+  "url": "https://getwaystone.dev/releases/linux/0.3.0-preview.1/waystone-skill-linux-0.3.0-preview.1.tar.gz",
   "version": "0.3.0"
 }

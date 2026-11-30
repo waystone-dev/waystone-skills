@@ -1,6 +1,6 @@
 # Waystone skills
 
-The `waystone` skill helps your agent turn recent work into a Waystone Project, an outcome Job and a Task with a runnable check. It works in Claude Code and Codex. Docs: https://waystone.dev/docs/
+The `waystone` skill helps your agent turn recent work into a Waystone Project, an outcome Job and a Task with a runnable check. It works in Claude Code and Codex. Docs: https://getwaystone.dev/docs/
 
 ## Install
 
@@ -27,7 +27,7 @@ In Claude Code you can also install it as a plugin:
 
 This repository holds the skill's scripts and a release record, `skills/waystone/release.json`. It holds no Waystone source code. On first run the skill runs `python3 scripts/install.py`, which:
 
-1. downloads the tarball named in `release.json` from `https://waystone.dev/releases/<tag>/<file>`;
+1. downloads the tarball named in `release.json` from `https://getwaystone.dev/releases/<tag>/<file>`;
 2. refuses it unless its SHA-256 equals the one pinned in `release.json`;
 3. refuses it unless the skill files inside it are byte-for-byte the ones installed beside the script;
 4. checks both binaries against their pinned hashes, runs `waystone --version`, and only then puts `waystone` and `waystone_service` in the skill's `bin/`.

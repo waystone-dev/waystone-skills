@@ -46,7 +46,7 @@ def tarball(files):
 
 
 class Server(http.server.ThreadingHTTPServer):
-    """Serves /releases/<tag>/<file> as a redirect to /download/..., as waystone.dev does to GitHub."""
+    """Serves /releases/<tag>/<file> as a redirect to /download/..., as getwaystone.dev does to GitHub."""
 
     def __init__(self, assets):
         self.assets, self.downloads = assets, 0
@@ -89,7 +89,7 @@ class Release:
         self.data = tarball(self.files)
         self.record = dict(schema="waystone.release/1", tag=TAG, version=VERSION, commit="0" * 40,
                            platform="linux-x86_64", asset=self.asset_name,
-                           url=f"https://waystone.dev/releases/{TAG}/{self.asset_name}", sha256=digest(self.data),
+                           url=f"https://getwaystone.dev/releases/{TAG}/{self.asset_name}", sha256=digest(self.data),
                            skill={n: digest(c) for n, c in self.files.items() if not n.startswith("bin/")},
                            binaries={n: digest(self.files["bin/" + n]) for n in ("waystone", "waystone_service")})
         self.server = Server({f"{TAG}/{self.asset_name}": self.data})
