@@ -1,0 +1,16 @@
+{
+  "binaries": {
+    "waystone": "b543a2531478747d283de88cd08a3a703065c3573585f05266bc06d22ae2359a",
+    "waystone_service": "21bf9707bc952b694435cc8b0257b0e51c198bce05b2353ec9ff2d429d0dfa77"
+  },
+  "commit": "d7247c3993e7921b6a084810e88fe5ea50e9e475",
+  "image": "rust:1.94.0-slim-bookworm@sha256:a86cada82e36ebd7a9bffed7548792c55a952fdb20718eea9278a936bcb76e62",
+  "platform": "linux-x86_64",
+  "schema": "waystone.build/1",
+  "tag": "linux/0.3.0-preview.1",
+  "toolchain": [
+    "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+    "cargo 1.94.0 (85eff7c80 2026-01-15)"
+  ],
+  "version": "0.3.0"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "waystone-skills",
+  "owner": {
+    "name": "waystone-dev"
+  },
+  "metadata": {
+    "description": "The waystone skill: start a Waystone Project, outcome and checked Task from your recent agent work."
+  },
+  "plugins": [
+    {
+      "name": "waystone",
+      "source": "./",
+      "description": "Turn your recent work into a Waystone Project, an outcome Job and a Task with a runnable check."
+    }
+  ]
+}

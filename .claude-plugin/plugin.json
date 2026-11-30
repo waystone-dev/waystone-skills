@@ -1,0 +1,8 @@
+{
+  "name": "waystone",
+  "version": "0.3.0-preview.1",
+  "description": "Turn your recent work into a Waystone Project, an outcome Job and a Task with a runnable check.",
+  "author": {"name": "waystone-dev"},
+  "homepage": "https://waystone.dev",
+  "repository": "https://github.com/waystone-dev/waystone-skills"
+}

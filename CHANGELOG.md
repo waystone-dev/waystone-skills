@@ -1,0 +1,42 @@
+# Waystone releases
+
+<!-- release linux/0.3.0-preview.1 -->
+## Waystone 0.3.0 preview 1
+
+`linux/0.3.0-preview.1` · released 2026-11-30T12:20:50Z · commit `d7247c3993e7921b6a084810e88fe5ea50e9e475` · waystone 0.3.0
+
+`waystone-skill-linux-0.3.0-preview.1.tar.gz` sha256 `6085a1cdc58d33a323919adfa7368e3d5fc7dbd3cdb409c10245aa85587fa8f7`
+
+Changes since `cbfc17dc4` (29 of 418 merges reach the CLI, service or skill):
+
+- Tagged Linux releases, a checksummed skill installer, and the release script. (d7247c399)
+- Waystone onboarding: install prompt, waystone skill, and a verified first Outcome. (2575cdd71)
+- Every Task write is admitted by the same measure its reads use. (6fd0dd40b)
+- Add-task to a busy Job: the service warns, and only it judges the confirmation. (f245ffa90)
+- Settlement identifiers: one principal cannot occupy another's settlement step. (86c916452)
+- Budget admission: a budget hold is never left Held without a way to recover it. (7171366ff)
+- Job limits and the 100-Task Job: a Job holds 100 Tasks and refuses the 101st. (73d595888)
+- Trace fix: a ticket or credential no longer reaches a client trace. (1b06320cd)
+- Settlement Hosting slice: a restricted connection lets one principal's requests overlap. (39ebab7f2)
+- Main becomes the service and its CLI, and the legacy tree moves to archive tags. (06cb2b496)
+- Release artifacts, staged binaries, simulated SSH, secret scan, second reader and the command matrix. (33add8a40)
+- "land" becomes "close"; the claim holder may close; task-closed carries its reference. (99f0ff186)
+- Webhooks and the notifier. (9839f5c73)
+- Decisions, messages, attribution and the answer rules. (76c1b0406)
+- Binding routes and bind. (c461f725a)
+- Status fold, named events, activity and pull subscriptions. (a07931ae2)
+- Client boundary, Project tickets, and the job and task commands. (bc2047fe9)
+- Listener mode, client enrollment and setup commands. (e0e093837)
+- The waystone CLI's client foundation for the service. (e57b77f32)
+- Claim leases, execution and decision waits, principal-attributed subscriptions, scoped loopback service. (ff737b760)
+- Retention-4 S5 refusal oracle successor on current main. (7d36dbe26)
+- Receipt-retention slice 3. (6eb73804e)
+- S4-judgment-hooks core (1a, 1b, 1c): Decider/Answerer ports, typed Decisions, Reread, SDK contract fixtures for history-reading deciders; reread host deferred per owner; extension-boundary check takes an explicit base. (0be6e9f60)
+- Fold kit agent-tree cost rollup. (cea6f9936)
+- Fold kit cost per PR. (8951f1c2f)
+- Fold kit usage import. (e1f3242d0)
+- Fold kit prices: recipe-supplied rates, no defaults. (9be307196)
+- Shared cap repair + trusted provisioning. (baa95e6e9)
+- Shared authenticated L0/L1 seam and L0L1-PROVIDERS-R2 local bindings. (6d093a905)
+<!-- /release linux/0.3.0-preview.1 -->
+
