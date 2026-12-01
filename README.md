@@ -34,7 +34,7 @@ This repository holds the skill's scripts and a release record, `skills/waystone
 
 It never builds from source and never runs Cargo. `tests/test_install.py` runs it against a hostile local Rust setup (a shared Cargo target, `WAYSTONE_BUILD_ROOT`, a shared Cargo build directory, and a `paths` override in `~/.cargo/config.toml`) and checks the binaries it installs are the release's.
 
-Releases run on Linux x86-64 with glibc 2.34 or newer. The current release is `linux/0.3.0-preview.1`. See [CHANGELOG.md](CHANGELOG.md).
+Releases run on Linux x86-64 with glibc 2.34 or newer. The current release is `linux/0.3.0-preview.2`. See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

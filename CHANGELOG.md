@@ -1,5 +1,18 @@
 # Waystone releases
 
+<!-- release linux/0.3.0-preview.2 -->
+## Waystone 0.3.0 preview 2
+
+`linux/0.3.0-preview.2` · released 2026-12-01T14:06:49Z · commit `3bc8ccb02475ed634c0c6a2bd1168359a9234d40` · waystone 0.3.0
+
+`waystone-skill-linux-0.3.0-preview.2.tar.gz` sha256 `8bc2ed8e321d05937beac1d27d7746c5f1046be5f41d4988753ee250111e3017`
+
+Changes since `linux/0.3.0-preview.1` (2 of 4 merges reach the CLI, service or skill):
+
+- Without login variables, the owner is the account's name. (3bc8ccb02)
+- The docs flow works with the bare CLI, and every error says what to do next. (3005c4771)
+<!-- /release linux/0.3.0-preview.2 -->
+
 <!-- release linux/0.3.0-preview.1 -->
 ## Waystone 0.3.0 preview 1
 
