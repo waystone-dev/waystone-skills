@@ -39,4 +39,4 @@ python3 scripts/listener.py "$profile" task show "$task" --brief "$brief"
 python3 scripts/listener.py "$profile" task verify "$task" --file "$receipt"
 ```
 
-Report the recorded goal, folder, Job, Task and check result. A successful close is identified by its result pointer. The separate lifecycle phase can still read Activated.
+Report the recorded goal, folder, Job, Task and check result. A successful check closes the Task with the result `succeeded` and the receipt as its pointer. The close ends the lease and is final, so `task state` then shows `"state":"closed"`, `"result":"succeeded"`, `"phase":"Completed"` and `"holder":null`.

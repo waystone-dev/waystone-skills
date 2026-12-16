@@ -1,5 +1,29 @@
 # Waystone releases
 
+<!-- release linux/0.3.0-preview.3 -->
+## Waystone 0.3.0 preview 3
+
+`linux/0.3.0-preview.3` · released 2026-12-16T13:39:40Z · commit `db100bfdd8049f49750833766504a514c7640a5e` · waystone 0.3.0
+
+`waystone-skill-linux-0.3.0-preview.3.tar.gz` sha256 `1eeee20915ba9cd33910386ab119f7ac7d5949a57ea835bfea40caba948ebc1e`
+
+### What's new
+
+- A close records how the Task ended: `waystone task close ID --file PATH --result succeeded` or `--result failed`.
+- A Task can wait for other Tasks: `waystone task add ID --after OTHER`.
+- The owner or the Job's coordinator can stop a Task and start it again, with a revised brief if needed: `waystone task pause` and `waystone task resume`.
+- An Outcome names a result with a check fixed before the work starts: `waystone outcome add`, `outcome show` and `outcome verify`.
+- The person who owns the work has their own class, `owner`. The owner reads everything, answers decisions, pauses Tasks and checks Outcomes.
+
+### If you are upgrading
+
+- Replace the command and the service together, then restart the service. Your existing store opens as it is.
+- An owner enrolled by preview 2 still has the class `reader`. [Give the owner its class](https://getwaystone.dev/docs/features/principals/#the-owner-of-an-older-listener).
+- If a Task closed by an older build has no result yet, [finish it](https://getwaystone.dev/docs/server/running/#finish-tasks-closed-by-an-older-build).
+
+Start with the [Quickstart](https://getwaystone.dev/docs/quickstart/).
+<!-- /release linux/0.3.0-preview.3 -->
+
 <!-- release linux/0.3.0-preview.2 -->
 ## Waystone 0.3.0 preview 2
 
