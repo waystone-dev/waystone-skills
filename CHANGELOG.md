@@ -1,5 +1,32 @@
 # Waystone releases
 
+<!-- release linux/0.3.0-preview.4 -->
+## Waystone 0.3.0 preview 4
+
+`linux/0.3.0-preview.4` · released 2026-12-17T04:28:03Z · commit `aadc70c27b4a4df644408159633f8c0fe61cb2b8` · waystone 0.3.0
+
+`waystone-skill-linux-0.3.0-preview.4.tar.gz` sha256 `b35ea0855dc49b8ffb69dbec1a93fc066d3e76fb767ed369670e5bcacec3eb7e`
+
+### What's new
+
+- Agent changes take effect at once. `waystone agent add`, `agent grant` and `agent revoke` apply to the running service when the command succeeds. You no longer restart it.
+- A removed agent loses access right away, on connections it already has open too.
+- `waystone service status --json` shows what the running service applies to each principal: `applied_generation`, `applied_revision` and `applied_carries`.
+- If a change is saved but not confirmed, the command exits 1 with `not_applied`, and `error.acceptance_state` is `unknown`. [Check live enrollment](https://getwaystone.dev/docs/features/principals/#check-live-enrollment) before you act.
+
+### If you are upgrading
+
+- Replace the command and the service together, then restart the service. A store from preview 2 or preview 3 opens as it is, and agent changes you had not applied yet take effect at that start.
+- Stop the old service before you change agents with the new command. The command refuses while an older service may still be running.
+- A new Project still needs one restart. You can set up its agents before that, and the commands say `applies at next listener start`.
+- If you edit `enrollment.json` by hand, the service does not start until you approve the change. Its message gives the command to run.
+
+### Known issues
+
+- If an agent's credential file is damaged and a change to agents is unconfirmed or was cut off, the service may not start. [Remove the damaged agent, or put its credential file back from a backup](https://getwaystone.dev/docs/features/principals/#revoke-a-worker-with-a-damaged-credential).
+- A backup [cannot restore a whole store yet](https://getwaystone.dev/docs/server/files/#what-a-backup-can-restore). A copy in a new folder does not work, so never delete or replace a store folder you need. Preview 3 has the same limit.
+<!-- /release linux/0.3.0-preview.4 -->
+
 <!-- release linux/0.3.0-preview.3 -->
 ## Waystone 0.3.0 preview 3
 
@@ -76,4 +103,3 @@ Changes since `cbfc17dc4` (29 of 418 merges reach the CLI, service or skill):
 - Shared cap repair + trusted provisioning. (baa95e6e9)
 - Shared authenticated L0/L1 seam and L0L1-PROVIDERS-R2 local bindings. (6d093a905)
 <!-- /release linux/0.3.0-preview.1 -->
-

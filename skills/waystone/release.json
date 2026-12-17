@@ -1,23 +1,23 @@
 {
-  "asset": "waystone-skill-linux-0.3.0-preview.3.tar.gz",
+  "asset": "waystone-skill-linux-0.3.0-preview.4.tar.gz",
   "binaries": {
-    "waystone": "c8932b96a5061da56d6b3873bf7c343d3b3d99a5796e830a8bd556d3cdcaf72f",
-    "waystone_service": "9790884faebcf5cde28f8c8728ce419ba723719d9727571de8598c1aa4aeda1d"
+    "waystone": "9a6cc8d3fe32a73afde2f69f310fed41b228e620e047b59ef502e5c29f372ff6",
+    "waystone_service": "f6db5eb1c03117c72651e3bf117edacf3dea77d680ab73e011c9e7f31ac966dd"
   },
-  "commit": "db100bfdd8049f49750833766504a514c7640a5e",
+  "commit": "aadc70c27b4a4df644408159633f8c0fe61cb2b8",
   "platform": "linux-x86_64",
   "schema": "waystone.release/1",
-  "sha256": "1eeee20915ba9cd33910386ab119f7ac7d5949a57ea835bfea40caba948ebc1e",
+  "sha256": "b35ea0855dc49b8ffb69dbec1a93fc066d3e76fb767ed369670e5bcacec3eb7e",
   "skill": {
     "SKILL.md": "d50890b80a0a97e144e9f7f0cc0e868008bd0c67b9ea46c0319ba09295043927",
-    "build.json": "feb01ff8c4061069b1d13c4fc1cff07840d619f75db8dc90f1b84f7b3745b519",
+    "build.json": "0cf319e0c41e5b7cb6e1734a4d034164565d2b83b7fe491841d0802901743d4e",
     "scripts/check.py": "add5bae4702867d956171d99085a36acf8ceb592efa6a8d11394fce623865b17",
     "scripts/install.py": "ef1097d810a217c31e04ebd81eb8b332aa9351e2abced5fa60d3947e62c39619",
     "scripts/listener.py": "a06b4bc2da7c59c56c11cedba750bc4af9875f618823ded68ef1c09c16f90bf7",
     "scripts/recent.py": "a98ab591bb74735ddc203159aa50708c93c4093475a6113932adfbe7ba1474f7",
     "scripts/start.py": "c2cc17a7d85cbb5e8d536d2ce09ce1962ee4f1efc972b092a6215de19e1e54fc"
   },
-  "tag": "linux/0.3.0-preview.3",
-  "url": "https://getwaystone.dev/releases/linux/0.3.0-preview.3/waystone-skill-linux-0.3.0-preview.3.tar.gz",
+  "tag": "linux/0.3.0-preview.4",
+  "url": "https://getwaystone.dev/releases/linux/0.3.0-preview.4/waystone-skill-linux-0.3.0-preview.4.tar.gz",
   "version": "0.3.0"
 }
